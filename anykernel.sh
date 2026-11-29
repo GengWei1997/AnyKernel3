@@ -35,7 +35,7 @@ flash_boot;
 ## end boot install
 
 # dtbo install
-flash_dtbo;
+flash_generic dtbo;
 ## end dtbo install
 
 # cache clean
